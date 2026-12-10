@@ -89,15 +89,15 @@
   # Приложение
 
   <p align="center">
- <img width="500px" src="images/img_1.png" alt="qr"/>
+ <img width="500px" src="/Image/img_1.png" alt="qr"/>
 </p>
 
 <p align="center">
- <img width="500px" src="Image/1.png" alt="qr"/>
+ <img width="500px" src="/Image/img_2.png" alt="qr"/>
 </p>
 
 <p align="center">
- <img width="500px" src="Image/1.png" alt="qr"/>
+ <img width="500px" src="Image/img_3.png" alt="qr"/>
 </p>
 
   [Основной экран программы](./images/img_1.png)
