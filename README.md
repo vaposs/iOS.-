@@ -88,21 +88,22 @@
 
   # Приложение
 
+## Рис 1. Представленно список из запрашеваемых рандомно 20 книг с сайта [OpenLibrary](https://openlibrary.org/dev/docs/restful_api#save) с открытым API (без ключей)
   <p align="center">
  <img width="500px" src="/Image/img_1.png" alt="qr"/>
 </p>
 
-Представленно список из запрашеваемых рандомно 20 книг с сайта [OpenLibrary](https://openlibrary.org/dev/docs/restful_api#save) с открытым API (без ключей)
 
+## Рис 2. Подробная информация о конкретно выбранной книге из списка.
 
 <p align="center">
- <img width="500px" src="/Image/img_2.png" alt="qr"/>
+ <img width="500px" src="/Image/img_2.png" alt="qr"/>w
 </p>
 
-Подробная информация о конкретно выбранной книге из списка.
+## Рис 3. Иерархия файлов в проекте.
 
 <p align="center">
  <img width="500px" src="Image/img_3.png" alt="qr"/>
 </p>
 
-Иерархия файлов в проекте.
+
