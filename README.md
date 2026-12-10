@@ -88,6 +88,18 @@
 
   # Приложение
 
-  [Основной экран программы](./images/img_1)
-  [Подробности одной позиции](./images/img_2)
-  [Иерархия файлов](./images/img_3)
+  <p align="center">
+ <img width="500px" src="images/img_1.png" alt="qr"/>
+</p>
+
+<p align="center">
+ <img width="500px" src="Image/1.png" alt="qr"/>
+</p>
+
+<p align="center">
+ <img width="500px" src="Image/1.png" alt="qr"/>
+</p>
+
+  [Основной экран программы](./images/img_1.png)
+  [Подробности одной позиции](./images/img_2.png)
+  [Иерархия файлов](./images/img_3.png)
