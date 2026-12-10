@@ -92,14 +92,17 @@
  <img width="500px" src="/Image/img_1.png" alt="qr"/>
 </p>
 
+Представленно список из запрашеваемых рандомно 20 книг с сайта [OpenLibrary](https://openlibrary.org/dev/docs/restful_api#save) с открытым API (без ключей)
+
+
 <p align="center">
  <img width="500px" src="/Image/img_2.png" alt="qr"/>
 </p>
+
+Подробная информация о конкретно выбранной книге из списка.
 
 <p align="center">
  <img width="500px" src="Image/img_3.png" alt="qr"/>
 </p>
 
-  [Основной экран программы](./images/img_1.png)
-  [Подробности одной позиции](./images/img_2.png)
-  [Иерархия файлов](./images/img_3.png)
+Иерархия файлов в проекте.
